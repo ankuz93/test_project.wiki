@@ -1,1 +1,3 @@
-Welcome to the test_project wiki!
+![](http://www.ifmo.ru/images/conferens/big/p204.jpg)
+
+# Проектная документация для выпускной квалификационной работы студентки Университета ИТМО Кузичкиной Анастасии
