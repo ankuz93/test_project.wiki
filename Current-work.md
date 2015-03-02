@@ -15,4 +15,5 @@ PREDATOR relies [Clang](http://clang.llvm.org/) to perform instrumentation the s
 
 [User Manual](https://github.com/ankuz93/test_project/wiki/PREDATOR-user-manual)
 
-We need to create the load on the instrumented system now to find a false sharing.
+The system Tbricks was instrumented by Predator.
+I have to create the load on the instrumented system now to find a false sharing.
