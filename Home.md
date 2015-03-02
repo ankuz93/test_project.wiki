@@ -9,5 +9,4 @@ Name of the theme: *__Research of False Cache Line Sharing Effects on CPUs__*
 Scientific adviser  Michael Kosyakov, Candidate of Engineering Sciences  
 Defense of bachelor work is scheduled for __June 2015__.
 
-False sharing is a well-known problem occurring in multiprocessor systems. It results in performance degradation on multi-threaded programs running on multiprocessor environments.
-
+Objectives of the project are set out [here](https://github.com/ankuz93/test_project/wiki/The-objectives-of-the-graduation-project).
