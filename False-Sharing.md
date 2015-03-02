@@ -1,0 +1,14 @@
+##1 Introduction
+
+The primary trend of processor design is multicore CPUs the last ten years. The reason for this is the need to increase the performance of computers. The use of multi-core technology achieves higher performance, while avoiding the growth of energy consumption.  
+The presence of multiple cores provides software developers to use parallelization. Programmers need to efficiently distribute the functionality of their applications through the available computing resources, organize parallel execution of tasks.
+
+##2 Сache  
+
+Modern multi-core processors have a multi-level organization of cache. Distinguish cache first, second and third levels.   
+*The first-level cache (L1)* works directly with the processor core, has the lowest access time.  
+*The second level cache (L2)* also belongs to a particular processor core. This cache is larger and slower than the first-level cache.  
+*The third-level cache (L3)* is the largest and slow, but still it is much faster than main memory. L3 cache shared by all CPU cores (in the architecture of processors Intel).  
+
+*Cache line* - is the smallest unit of information that can be transferred between main memory and cache. The size of the cache line may vary for different processors, but in most x86 processors it is 64 bytes. Each cache line has a special status flag to track data modification operations.  
+
