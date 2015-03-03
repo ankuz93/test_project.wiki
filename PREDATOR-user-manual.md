@@ -1,4 +1,4 @@
-###1  Compiling the llvm compiler
+###  Compiling the llvm compiler
 
 1. Create and change directory to *llvm-clang-src*  
 `   mkdir llvm-clang-src`  
@@ -28,11 +28,11 @@
 13. Building compiler  
 `   make -j8 & make install`  
 
-###2  Compiling the runtime system (library)
+###  Compiling the runtime system (library)
 1. `cd runtime`
 2. `make`
 
-###3  Compiling a program
+###  Compiling a program
 `$(CLANG DIR)/bin/clang -Wl,$(RUNTIME DIR)/runtime/libdefault64.so -finstrumenter -g test.c
 -lpthread -o test`
 
