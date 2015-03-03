@@ -1,20 +1,31 @@
 ###1  Compiling the llvm compiler
 
-1. `mkdir llvm-clang-src`
-2. `cd llvm-clang-src`
-3. `wget http://llvm.org/releases/3.2/llvm-3.2.src.tar.gz`
-4. `wget http://llvm.org/releases/3.2/clang-3.2.src.tar.gz`
-5. `tar zxvf llvm-3.2.src.tar.gz`
-6. `tar zxvf clang-3.2.src.tar.gz`
-7. `mv clang-3.2.src llvm-3.2.src/tools/clang`
-8. `cd llvm-3.2.src`
-9. `patch -Np1 < ../../falsesharing/project/compiler/instrumenter.llvm-3.2.patch`
-10. `mkdir -p llvm-3.2-build`
-11. `mkdir -p llvm-3.2-build`
-12. `../llvm-clang-src/llvm-3.2.src/configure --prefix=/home/tianc/git/llvm-3.2-build/ --sysconfdir=/etc --libdir=/home/tianc/git/llvm-
-3.2-build/lib/llvm --enable-optimized --enable-shared --enable-targets=all --disable-assertions --disabledebug-
-runtime --disable-expensive-checks`
-13. `make -j8 & make install`
+1. Create and change directory to *llvm-clang-src*  
+`   mkdir llvm-clang-src`  
+`   cd llvm-clang-src`
+
+2. Download sources of [llvm](http://llvm.org/) and [clang](http://clang.llvm.org/)  
+`   wget http://llvm.org/releases/3.2/llvm-3.2.src.tar.gz`  
+`   wget http://llvm.org/releases/3.2/clang-3.2.src.tar.gz`  
+
+5. Unpackage downloaded archives  
+`   tar zxvf llvm-3.2.src.tar.gz`  
+`   tar zxvf clang-3.2.src.tar.gz -C llvm-3.2.src/tools/clang`  
+
+8. Change directory to *llvm-3.2.src* and modify [clang](http://clang.llvm.org/) with [PREDATOR](https://github.com/plasma-umass/Predator) patch  
+`   cd llvm-3.2.src`  
+`   patch -Np1 < ../../falsesharing/project/compiler/instrumenter.llvm-3.2.patch`  
+
+10. Create and change directory to *llvm-3.2-build*  
+`   mkdir -p llvm-3.2-build`  
+`   cd llvm-3.2-build`  
+
+12. Preparation to build the compiler  
+`../llvm-clang-src/llvm-3.2.src/configure --prefix=/home/tianc/git/llvm-3.2-build/ --sysconfdir=/etc  
+--libdir=/home/tianc/git/llvm-3.2-build/lib/llvm --enable-optimized --enable-shared --enable-targets=all  
+--disable-assertions --disabl-edebug-runtime --disable-expensive-checks`  
+
+13. `make -j8 & make install`  
 
 ###2  Compiling the runtime system (library)
 1. `cd runtime`
