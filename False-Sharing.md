@@ -16,7 +16,8 @@ The presence of the cache memory increases the processing speed, but complicates
 __*Cache coherency*__ - cache's property for maintain the integrity of data stored in local caches of all cores. There are special cache coherence protocol to implement cache coherency.  
 
 ##3 False sharing  
-False sharing occurs when threads on different processors modify variables that reside on the same cache line. This invalidates the cache line and forces an update, which hurts performance.
+False sharing occurs when threads on different processors modify variables that reside on the same cache line. This invalidates the cache line and forces an update, which hurts performance.  
+
 ![](https://pp.vk.me/c624716/v624716821/2233d/rDqEhhloSQ0.jpg)  
 
 False cache line sharing difficult to detect and negatively affects the performance of the application.
