@@ -25,7 +25,7 @@
 --libdir=/home/tianc/git/llvm-3.2-build/lib/llvm --enable-optimized --enable-shared --enable-targets=all  
 --disable-assertions --disabl-edebug-runtime --disable-expensive-checks`  
 
-13. Building compiler
+13. Building compiler  
 `   make -j8 & make install`  
 
 ###2  Compiling the runtime system (library)
