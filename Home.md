@@ -2,7 +2,6 @@
 
 ## Project documentation for the graduation bachelor work by Kuzichkina Anastasia, the University ITMO    
 
-***
 
 Name of the theme: *__Research of False Cache Line Sharing Effects on CPUs__*.
 
